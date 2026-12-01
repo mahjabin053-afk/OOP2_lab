@@ -161,9 +161,8 @@ Change `Data Source` if you want to use a different SQL Server instance.
 
 ## 👤 Author
 
-**Your Name**
-GitHub: [@your-username](https://github.com/your-username)
-
+****Md Khalakun Nur Chy**
+GitHub: [@tayef436](https://github.com/tayef436)
 ---
 
 ## 📄 License
